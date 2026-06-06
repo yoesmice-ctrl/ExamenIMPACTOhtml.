@@ -1,0 +1,762 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #fffdf8;
+}
+
+
+.header{
+    background-color: #ffb703;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+}
+
+.logo{
+    font-size: 28px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.logo:hover{
+    transform: scale(1.03);
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+}
+
+.navbar a{
+    text-decoration: none;
+    color: black;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover{
+    color: white;
+}
+
+.hero{
+    height: 90vh;
+
+    background-image: url("../img/depositphotos_40214727-stock-photo-dog-and-cat-playing-together.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 0 10%;
+
+    position: relative;
+}
+
+.hero::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.45);
+}
+
+.hero-content{
+    max-width: 600px;
+    position: relative;
+    z-index: 2;
+}
+
+
+.hero-content h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+
+.hero-content p{
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: white;
+}
+
+
+.btn{
+    display: inline-block;
+    background-color: #fb8500;
+    color: white;
+    padding: 15px 35px;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.btn:hover{
+    background-color: #e76f00;
+    transform: translateY(-3px);
+}
+
+
+.carrusel-section{
+    padding: 50px 10%;
+    background-color: white;
+}
+
+.carrusel{
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.slides{
+    display: flex;
+    width: 500%;
+    animation: slider 15s infinite;
+}
+
+.slides img{
+    width: 20%;
+    height: 500px;
+    object-fit: cover;
+}
+
+@keyframes slider{
+
+    0%,15%{
+        transform: translateX(0%);
+    }
+
+    20%,35%{
+        transform: translateX(-20%);
+    }
+
+    40%,55%{
+        transform: translateX(-40%);
+    }
+
+    60%,75%{
+        transform: translateX(-60%);
+    }
+
+    80%,95%{
+        transform: translateX(-80%);
+    }
+
+    100%{
+        transform: translateX(0%);
+    }
+
+}
+
+
+
+.mision-vision{
+    display: flex;
+    gap: 30px;
+    padding: 80px 10%;
+    background-color: #fff8ec;
+}
+
+.box{
+    flex: 1;
+    background-color: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.box:hover{
+    transform: translateY(-8px);
+}
+
+.box h2{
+    color: #fb8500;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+.box p{
+    color: #555;
+    line-height: 1.8;
+}
+
+
+.destacados{
+    padding: 80px 10%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    background-color: #fff8ec;
+}
+
+.card{
+    background-color: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+.card img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.card:hover img{
+    transform: scale(1.05);
+}
+
+.card h2{
+    padding: 20px 20px 10px;
+    color: #333;
+}
+
+.card p{
+    padding: 0 20px 20px;
+    line-height: 1.6;
+    color: #666;
+}
+
+
+.card-btn{
+    display: inline-block;
+    margin: 0 20px 20px;
+    padding: 12px 25px;
+    background-color: #fb8500;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card-btn:hover{
+    background-color: #e76f00;
+}
+
+
+.adopta-title{
+    text-align: center;
+    padding: 80px 10%;
+    background-color: #fff8ec;
+}
+
+.adopta-title h1{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.adopta-title p{
+    font-size: 18px;
+    color: #666;
+}
+
+.animals-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    padding: 2rem;
+}
+
+.animal-card{
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #e5e5e5;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+
+
+    .animal-card:hover{
+        transform: translateY(-8px);
+    }
+}
+
+.animal-card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    transition: 0.5s;
+}
+
+.animal-card:hover img{
+    transform: scale(1.05);
+}
+
+.animal-info{
+    padding: 20px;
+}
+
+.animal-info h2{
+    margin-bottom: 10px;
+}
+
+.animal-info p{
+    margin-bottom: 15px;
+    color: #666;
+}
+
+.available{
+    display: inline-block;
+    background-color: #4CAF50;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.adopted{
+    display: inline-block;
+    background-color: #e63946;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+
+.perfil-container{
+    display: flex;
+    gap: 50px;
+    padding: 80px 10%;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.perfil-img{
+    flex: 1;
+}
+
+.perfil-img img{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.perfil-info{
+    flex: 1;
+}
+
+.perfil-info h1{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.perfil-description{
+    margin: 30px 0;
+    line-height: 1.8;
+    color: #555;
+}
+
+.perfil-details p{
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+
+.contact-section{
+    padding: 60px 10%;
+}
+
+.contact-form{
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.form-group{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.form-group label{
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.form-group textarea{
+    min-height: 150px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+    outline: none;
+    border-color: #fb8500;
+}
+
+
+.footer{
+    background-color: #222;
+    color: white;
+    padding: 50px 10%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer div{
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer h2,
+.footer h3{
+    margin-bottom: 20px;
+    color: #ffb703;
+}
+
+.footer p{
+    line-height: 1.8;
+    color: #ddd;
+}
+
+
+@media(max-width:900px){
+
+    .animals-grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media(max-width:768px){
+
+    .mision-vision{
+        flex-direction: column;
+    }
+
+    .footer{
+        flex-direction: column;
+        text-align: center;
+    }
+    .header{
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .navbar{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media(max-width:480px){
+
+    .animals-grid{
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =========================
+PAGINA IMPACTO
+========================= */
+
+.impacto-title{
+    text-align: center;
+    padding: 100px 10%;
+    background-color: #fff8ec;
+}
+
+.impacto-title h1{
+    font-size: 70px;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+.impacto-title p{
+    font-size: 22px;
+    color: #666;
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* =========================
+METRICAS DE IMPACTO
+========================= */
+
+.metrics{
+    padding: 80px 10%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+
+    background-color: #ffffff;
+
+    border-top: 4px solid #ffb703;
+    border-bottom: 4px solid #ffb703;
+}
+
+.metric-card{
+    background-color: #fff8ec;
+    padding: 35px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+
+    animation: aparecer 1s ease;
+}
+
+.metric-card:hover{
+    transform: translateY(-8px);
+}
+
+.metric-card h2{
+    font-size: 55px;
+    color: #fb8500;
+    margin-bottom: 15px;
+}
+
+.metric-card h3{
+    font-size: 22px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.metric-card p{
+    font-size: 14px;
+    color: #777;
+}
+
+/* =========================
+GRAFICO DE IMPACTO
+========================= */
+
+.impacto-grafico{
+    padding: 80px 10%;
+    background-color: #fff8ec;
+
+    border-top: 4px solid #fb8500;
+    border-bottom: 4px solid #fb8500;
+}
+
+.impacto-grafico h2{
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 50px;
+    color: #333;
+}
+
+.grafico{
+    max-width: 900px;
+    margin: auto;
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.barra-item{
+    margin-bottom: 30px;
+}
+
+.barra-item span{
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #333;
+}
+
+.barra{
+    width: 100%;
+    height: 35px;
+    background-color: #e5e5e5;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.valor{
+    height: 100%;
+    border-radius: 20px;
+
+    color: white;
+    font-weight: bold;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/*
+Proporción visual:
+324 = 100%
+289 = 89%
+42 = 13%
+18 = 6%
+
+Fórmula:
+width = (valor / 324) * 100%
+*/
+
+.rescates{
+    width: 100%;
+    background-color: #fb8500;
+    animation: crecerBarra 2s ease;
+}
+
+.adopciones{
+    width: 89%;
+    background-color: #ffb703;
+    animation: crecerBarra 2s ease;
+}
+
+.voluntarios{
+    width: 13%;
+    background-color: #4CAF50;
+    animation: crecerBarra 2s ease;
+}
+
+.eventos{
+    width: 6%;
+    background-color: #2196F3;
+    animation: crecerBarra 2s ease;
+}
+
+/* =========================
+NARRATIVA FINAL
+========================= */
+
+.impacto-texto{
+    text-align: center;
+    padding: 60px;
+    margin: 60px 10%;
+
+    background-color: white;
+
+    border-radius: 20px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+
+    border-top: 4px solid #4CAF50;
+    border-bottom: 4px solid #4CAF50;
+
+    animation: aparecer 1.5s ease;
+}
+
+.impacto-texto h2{
+    font-size: 40px;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+.impacto-texto p{
+    max-width: 900px;
+    margin: 0 auto 30px;
+    line-height: 1.8;
+    color: #555;
+    font-size: 18px;
+}
+
+/* =========================
+ANIMACIONES
+========================= */
+
+@keyframes crecerBarra{
+
+    from{
+        width: 0;
+    }
+
+}
+
+@keyframes aparecer{
+
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* =========================
+RESPONSIVE IMPACTO
+========================= */
+
+@media(max-width:900px){
+
+    .metrics{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media(max-width:480px){
+
+    .metrics{
+        grid-template-columns: 1fr;
+    }
+
+    .impacto-title h1{
+        font-size: 45px;
+    }
+
+    .impacto-title p{
+        font-size: 18px;
+    }
+
+    .impacto-grafico h2,
+    .impacto-texto h2{
+        font-size: 30px;
+    }
+
+    .impacto-texto{
+        padding: 40px 20px;
+        margin: 30px 5%;
+    }
+
+}
